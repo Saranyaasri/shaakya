@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang=en>
+<head>
+<title></title>
+</head>
+<body>
+<!--table-->
+<table border = 1 cellspacing =6 cell padding = 10 height = 400 width = 400  background = media/ing/city.jpg>
+
+
+<thead>
+<tr>
+<th colspan=2>personal data</th>
+</tr>
+<tr>
+<th>
+<strong>name</strong>
+</th>
+<th>hema</th>
+</tr>
+<tr>
+<th>
+<strong>maild id</strong>
+</th>
+<th>hema@gmail.com</th>
+</tr>
+<tr>
+<th rowspan = 2>
+<strong>mobile no</strong>
+</th>
+</tr>
+<tr>
+<th rowspan = 2>7889045676<br>8956238956
+
+</th>
+
+</tr>
+
+</body>
+</table>
+</body>
+</html>
+
+
