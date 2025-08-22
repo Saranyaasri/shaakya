@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+<title>assisgnment</title>
+</head>
+
+<body>
+
+<p>
+<strong>welcome to html</strong>,<br>
+with html you can create your 
+<mark>own static website</mark>,<br>
+it is<strong>easy to learn</strong> and <del>case sensitive</del>case insensitive ,<br>
+platform independent
+
+</p>
+<hr>
+
+</body>
+</html>
